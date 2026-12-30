@@ -1,38 +1,19 @@
 # BeMestra ClearPath™
-**72-Hour Pre-Visit Referral & Prior-Authorization Readiness Engine**
+**72-Hour Pre-Visit Referral & Prior-Authorization Readiness Prototype**
 
-Developed by **BeMestra Healthcare Solutions, LLC** (Colorado Springs, CO)
+### Live Interactive Demo
+Test the pre-visit readiness workflow at: `[your-org-or-username].github.io/clearpath/` *(Synthetic sample data only — do not enter real patient information).*
 
----
-
-### Live Interactive Prototype
-👉 **[Launch the BeMestra ClearPath Demo](https://github.io)**
-
----
-
-### What Problem It Solves
-Independent outpatient clinics (physical therapy, behavioral health, specialty care, and diagnostic imaging) lose thousands of dollars and hours of front-desk staff time every month when patients arrive with missing primary care referrals, expired prior authorizations, or unverified insurance rules. 
-
-**BeMestra ClearPath™** shifts clinic revenue-cycle management from reactive claim-denial recovery to **proactive 72-hour pre-visit prevention**—without requiring a disruptive or expensive Electronic Health Record (EHR) overhaul.
-
----
-
-### How the Workflow Works
-1. **Pre-Visit Intake:** Clinic staff (or the patient) enter basic encounter details—insurance payer (TRICARE Prime, TRICARE Select, Colorado Medicaid, UnitedHealthcare, Anthem BCBS), scheduled CPT/service type, and current referral/authorization status—72 hours before the visit.
-2. **Automated Payer-Rule Check:** ClearPath evaluates the encounter against payer-specific referral and prior-authorization rules.
-3. **Actionable Front-Desk Status:** Generates an immediate **Red (Hold Appointment)**, **Yellow (Verify Benefits)**, or **Green (Cleared for Visit)** alert with step-by-step front-desk action items before the patient arrives.
-
----
-
-### Compliance & Data Notice
-* **Demonstration Mode Only:** This public prototype runs strictly on synthetic, non-identifiable sample data. Do not enter real Protected Health Information (PHI) into this public demo.
-* **Production Deployments:** Commercial clinic deployments are configured inside HIPAA-compliant environments under an executed Business Associate Agreement (BAA) and full encryption protocols.
-
----
+### Overview
+**BeMestra ClearPath™** demonstrates a pre-visit payer readiness workflow designed to identify missing referrals and prior authorizations 72 hours before outpatient appointments. This lightweight administrative model helps independent clinics prevent avoidable claim denials and front-desk bottlenecks without requiring an EHR overhaul.
 
 ### About BeMestra Healthcare Solutions, LLC
-**BeMestra Healthcare Solutions, LLC** is a SAM.gov-registered **Woman-Owned Small Business (WOSB)** and **Minority-Owned Small Business** based in Colorado Springs, Colorado, specializing in digital health workflow modernization, revenue-cycle readiness, and HIPAA administrative Standard Operating Procedures (SOPs).
+Led by **Nicole Hernandez, MBA, HPOC℠** (Master of Business Administration in Healthcare Management; HIPAA Privacy Officer, Certified), **BeMestra Healthcare Solutions, LLC** is a Colorado Springs healthcare consulting firm helping independent practices improve business performance, protect revenue, lower risk, and scale sustainably.
 
-* **Website:** [bemestrahealthcaresolutions.com](https://bemestrahealthcaresolutions.com)
-* **Direct Contact:** enhernandez@bemestra.com
-* **General Inquiries:** info@bemestra.com
+* **Core Advisory Pillars:** Operations, Revenue & Payers, Compliance & Risk, Workflow & Informatics, and Strategic Growth — delivered through a six-stage method (**Assess, Identify, Prioritize, Build, Implement, Measure**).
+* **Specialized Support:** Independent operational consulting for practices serving military-connected communities and TRICARE payer workflows *(not affiliated with or endorsed by TRICARE, TriWest, or the Defense Health Agency)*.
+* **Who We Serve:** Independent and physician-owned practices across primary care, behavioral health, rehabilitation/therapy, and specialty medicine, alongside federal contracting partners.
+* **Contact & Credentials:** `info@bemestrahealthcaresolutions.com` | `bemestrahealthcaresolutions.com` | ORCID: `0009-0007-8902-797X`
+* **Federal Registration:** Active SAM.gov Entity (All Awards) | UEI: `EWW2EY1N35J1` | CAGE: `22T83` | Registered NAICS: `541611` (Primary), `541511`, `541618`, `541690` | PSC: `R408`, `R422`, `R499`
+
+*Advisory Notice: BeMestra provides operational, administrative, compliance, technology, revenue-cycle, and market consulting only. Services do not constitute legal advice, compliance certification, clinical care, medical judgment, CPA audit services, or tax advice.*
