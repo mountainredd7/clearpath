@@ -2,13 +2,13 @@
 **72-Hour Pre-Visit Referral & Prior-Authorization Readiness Prototype**
 
 ### Live Interactive Demo
-Test the pre-visit readiness workflow at: `[your-org-or-username].github.io/clearpath/` *(Synthetic sample data only — do not enter real patient information).*
+Test the pre-visit readiness workflow: **[Launch BeMestra ClearPath](https://github.io)** *(Uses synthetic sample data only — never enter real patient information).*
 
 ### Overview
-**BeMestra ClearPath™** demonstrates a pre-visit payer readiness workflow designed to identify missing referrals and prior authorizations 72 hours before outpatient appointments. This lightweight administrative model helps independent clinics prevent avoidable claim denials and front-desk bottlenecks without requiring an EHR overhaul.
+**BeMestra ClearPath™** demonstrates a pre-visit payer readiness workflow designed to catch missing referrals and prior authorizations 72 hours before outpatient appointments. This lightweight administrative model helps independent clinics prevent avoidable claim denials and front-desk bottlenecks without an EHR overhaul.
 
 ### About BeMestra Healthcare Solutions, LLC
-Led by **Nicole Hernandez, MBA, HPOC℠** , **BeMestra Healthcare Solutions, LLC** is a Colorado Springs healthcare consulting firm helping independent practices improve business performance, protect revenue, lower risk, and scale sustainably.
+Led by **Nicole Hernandez, MBA, HPOC℠**, **BeMestra Healthcare Solutions, LLC** is a Colorado Springs healthcare business consulting firm helping independent practices improve business performance, protect revenue, lower risk, and scale sustainably.
 
 * **Core Advisory Pillars:** Operations, Revenue & Payers, Compliance & Risk, Workflow & Informatics, and Strategic Growth — delivered through a six-stage method (**Assess, Identify, Prioritize, Build, Implement, Measure**).
 * **Specialized Support:** Independent operational consulting for practices serving military-connected communities and TRICARE payer workflows *(not affiliated with or endorsed by TRICARE, TriWest, or the Defense Health Agency)*.
