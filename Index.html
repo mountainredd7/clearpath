@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeMestra ClearPath</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f1f5f9;padding:16px;margin:0}
+.box{max-width:600px;margin:auto;background:#fff;border-radius:10px;border:1px solid #cbd5e1;overflow:hidden}
+.top{background:#0f4c5c;color:#fff;padding:18px}
+.top h2{margin:0;font-size:20px}
+.top p{margin:4px 0 0;font-size:12px;color:#cbd5e1}
+.pad{padding:18px}
+label{display:block;font-size:13px;font-weight:bold;margin:10px 0 4px;color:#334155}
+select,input{width:100%;padding:10px;border:1px solid #94a3b8;border-radius:6px;font-size:14px;box-sizing:border-box}
+button{width:100%;background:#0f4c5c;color:#fff;border:none;padding:14px;font-size:15px;font-weight:bold;border-radius:6px;margin-top:16px;cursor:pointer}
+.res{display:none;margin-top:18px;padding:16px;border-radius:6px;border-left:6px solid #333;font-size:14px;line-height:1.5}
+.red{background:#fef2f2;border-color:#dc2626;color:#991b1b}
+.yellow{background:#fefce8;border-color:#ca8a04;color:#854d0e}
+.green{background:#f0fdf4;border-color:#16a34a;color:#166534}
+.ft{background:#f8fafc;padding:12px;font-size:11px;color:#64748b;text-align:center;border-top:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+<div class="box">
+<div class="top">
+<h2>BeMestra ClearPath™</h2>
+<p>72-Hour Pre-Visit Referral &amp; Prior-Auth Readiness Engine</p>
+</div>
+<div class="pad">
+<label>Sample Patient ID</label>
+<input id="pt" value="PT-1042 (Sample)">
+<label>Insurance Payer</label>
+<select id="pay">
+<option>TRICARE Prime</option>
+<option>Colorado Medicaid</option>
+<option>TRICARE Select</option>
+<option>UnitedHealthcare</option>
+</select>
+<label>Scheduled Visit Type</label>
+<select id="vis">
+<option>Physical Therapy Evaluation</option>
+<option>Diagnostic MRI / CT Scan</option>
+<option>Behavioral Health Visit</option>
+</select>
+<label>Referral &amp; Authorization Status</label>
+<select id="st">
+<option value="missing">Missing / Pending Referral or Auth</option>
+<option value="unchecked">Referral Valid — Prior Auth Not Checked</option>
+<option value="ok">Valid Referral &amp; Approved Auth # on File</option>
+</select>
+<button onclick="run()">Run 72-Hour Readiness Check</button>
+<div id="out" class="res"></div>
+</div>
+<div class="ft">BeMestra Healthcare Solutions, LLC • Colorado Springs, CO (Demo Mode)</div>
+</div>
+<script>
+function run(){
+var pt=document.getElementById("pt").value;
+var pay=document.getElementById("pay").value;
+var vis=document.getElementById("vis").value;
+var st=document.getElementById("st").value;
+var r=document.getElementById("out");
+r.style.display="block";
+if(st==="missing"){
+r.className="res red";
+r.innerHTML="<strong>RED — HOLD APPOINTMENT ("+pt+")</strong><br><br>"+pay+" requires an active referral/prior-auth on file before "+vis+". Request documentation from ordering PCP 72 hours prior to visit to prevent automatic claim denial.";
+}else if(st==="unchecked"){
+r.className="res yellow";
+r.innerHTML="<strong>YELLOW — VERIFY BENEFITS ("+pt+")</strong><br><br>Referral is on file, but "+pay+" visit caps and prior-authorization rules for "+vis+" must be verified in payer portal before check-in.";
+}else{
+r.className="res green";
+r.innerHTML="<strong>GREEN — CLEARED FOR VISIT ("+pt+")</strong><br><br>All "+pay+" referral and authorization requirements verified for "+vis+". Patient cleared for check-in.";
+}
+}
+</script>
+</body>
+</html>
+ 
