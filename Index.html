@@ -25,14 +25,16 @@ button{width:100%;background:#0f4c5c;color:#fff;border:none;padding:14px;font-si
 <div class="box">
 <div class="top">
 <h2>BeMestra ClearPath™</h2>
-<p>72-Hour Pre-Visit Referral &amp; Prior-Auth Readiness Engine</p>
+<p>Pre-Visit Referral &amp; Authorization Readiness Demo</p>
 </div>
+
 <div class="pad">
 
-<p><strong>Demo only:</strong> Use fictional information. Do not enter real patient names, identifiers, or health information.</p>
+<p><strong>Demo only:</strong> Use fictional information. Do not enter real patient names, identifiers, or health information. This demo does not verify coverage, payer requirements, or authorizations.</p>
 
 <label>Sample Patient ID</label>
 <input id="pt" value="PT-1042 (Sample)">
+
 <label>Insurance Payer</label>
 <select id="pay">
 <option>TRICARE Prime</option>
@@ -40,23 +42,28 @@ button{width:100%;background:#0f4c5c;color:#fff;border:none;padding:14px;font-si
 <option>TRICARE Select</option>
 <option>UnitedHealthcare</option>
 </select>
+
 <label>Scheduled Visit Type</label>
 <select id="vis">
 <option>Physical Therapy Evaluation</option>
 <option>Diagnostic MRI / CT Scan</option>
 <option>Behavioral Health Visit</option>
 </select>
+
 <label>Referral &amp; Authorization Status</label>
 <select id="st">
 <option value="missing">Missing / Pending Referral or Auth</option>
 <option value="unchecked">Referral Valid — Prior Auth Not Checked</option>
 <option value="ok">Valid Referral &amp; Approved Auth # on File</option>
 </select>
-<button onclick="run()">Run 72-Hour Readiness Check</button>
+
+<button onclick="run()">Show Demo Result</button>
 <div id="out" class="res"></div>
 </div>
+
 <div class="ft">BeMestra Healthcare Solutions, LLC • Colorado Springs, CO (Demo Mode)</div>
 </div>
+
 <script>
 function run(){
 var pt=document.getElementById("pt").value;
@@ -64,17 +71,32 @@ var pay=document.getElementById("pay").value;
 var vis=document.getElementById("vis").value;
 var st=document.getElementById("st").value;
 var r=document.getElementById("out");
+
+var title=document.createElement("strong");
+var detail=document.createElement("p");
+
+r.replaceChildren();
 r.style.display="block";
+
 if(st==="missing"){
 r.className="res red";
-r.innerHTML="<strong>RED — HOLD APPOINTMENT ("+pt+")</strong><br><br>"+pay+" requires an active referral/prior-auth on file before "+vis+". Request documentation from ordering PCP 72 hours prior to visit to prevent automatic claim denial.";
+title.textContent="RED — FOLLOW UP";
+detail.textContent="For sample ID "+pt+", the selected status indicates a missing or pending referral or authorization. Check the applicable requirements and obtain any needed documentation for "+vis+" with "+pay+" before the visit.";
 }else if(st==="unchecked"){
 r.className="res yellow";
-r.innerHTML="<strong>YELLOW — VERIFY BENEFITS ("+pt+")</strong><br><br>Referral is on file, but "+pay+" visit caps and prior-authorization rules for "+vis+" must be verified in payer portal before check-in.";
+title.textContent="YELLOW — VERIFY";
+detail.textContent="For sample ID "+pt+", the selected status indicates a referral is on file and authorization has not been checked. Verify the applicable benefits and authorization requirements for "+vis+" with "+pay+".";
 }else{
 r.className="res green";
-r.innerHTML="<strong>GREEN — CLEARED FOR VISIT ("+pt+")</strong><br><br>All "+pay+" referral and authorization requirements verified for "+vis+". Patient cleared for check-in.";
+title.textContent="GREEN — STATUS ENTERED";
+detail.textContent="For sample ID "+pt+", you selected that a valid referral and approved authorization are on file for "+vis+" with "+pay+". Confirm that the information meets applicable requirements.";
 }
+
+r.append(title,detail);
+
+var note=document.createElement("p");
+note.textContent="Demo result based only on your selections. No payer, coverage, referral, or authorization has been independently verified. The demo does not calculate a 72-hour deadline.";
+r.append(note);
 }
 </script>
 </body>
