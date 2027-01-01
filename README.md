@@ -1,6 +1,6 @@
 # BeMestra ClearPath™
 
-**72-Hour Pre-Visit Referral & Prior-Authorization Readiness Prototype**
+**Pre-Visit Referral & Prior-Authorization Readiness Prototype**
 
 ### Live Interactive Demo
 
@@ -10,7 +10,7 @@ Test the pre-visit readiness workflow: [**Launch BeMestra ClearPath**](https://m
 
 ### Overview
 
-**BeMestra ClearPath™** demonstrates a pre-visit payer readiness workflow designed to catch missing referrals and prior authorizations 72 hours before outpatient appointments. This lightweight administrative model helps independent clinics prevent avoidable claim denials and front-desk bottlenecks without an EHR overhaul.
+**BeMestra ClearPath™** demonstrates a pre-visit workflow for identifying referral and authorization follow-up based on information entered by a user. A practice could use a 72-hour review as a workflow goal. This prototype does not calculate appointment deadlines, connect to payer systems, or verify coverage, payer requirements, referrals, or authorizations. Staff must confirm applicable requirements and the status of each request through the appropriate payer or other source.
 
 ### About BeMestra Healthcare Solutions, LLC
 
